@@ -1,0 +1,17 @@
+[project]
+name = "iocscan"
+version = "0.1.0"
+description = "Multi-source IOC intelligence pipeline"
+requires-python = ">=3.11"
+dependencies = [
+  "click",
+  "requests",
+  "pandas",
+  "reportlab",
+]
+
+[project.scripts]
+iocscan = "src.cli.entrypoint:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

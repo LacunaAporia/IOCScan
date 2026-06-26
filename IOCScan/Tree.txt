@@ -1,0 +1,62 @@
+iocscan/
+  README.md
+  pyproject.toml
+  .gitignore
+  .env.example
+
+  src/
+    models/
+      intel_record.py
+      source_result.py
+      raw_source_data.py
+
+    config/
+      settings.py
+
+    errors/
+      model.py
+
+    logging/
+      logger.py
+
+    scanners/
+      __init__.py
+      _common.py
+      virustotal.py
+      abuseipdb.py
+      urlscan.py
+      rdap.py
+      shodan.py
+
+    normalizers/
+      vt_normalizer.py
+      abuse_normalizer.py
+      urlscan_normalizer.py
+      rdap_normalizer.py
+      shodan_normalizer.py
+
+    orchestrator/
+      risk_engine.py
+      correlate.py
+      scan_orchestrator.py
+      batch_orchestrator.py
+
+    storage/
+      record_store.py
+      index_store.py
+
+    renderers/
+      ascii_renderer.py
+      pdf_renderer.py
+      output_router.py
+
+    cli/
+      scan_cmd.py
+      show_cmd.py
+      list_cmd.py
+      batch_cmd.py
+      entrypoint.py
+
+  tests/
+    test_risk_engine.py
+    test_normalizers.py
